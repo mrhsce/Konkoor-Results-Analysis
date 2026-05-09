@@ -1,0 +1,11 @@
+The total count is 594
+The count of boys is 285
+The percentage of boys: 0.48
+The count of girls is 309
+The percentage of girls: 0.52
+The count of accepted is 221
+The count of not accepted is 373
+The percentage of accepted: 0.37
+The percentage of not accepted: 0.63
+The percentage of accepted boys: 0.49
+The percentage of accepted girls: 0.27
